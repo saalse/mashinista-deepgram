@@ -75,8 +75,11 @@ DIRECT_AUDIO = {".wav", ".mp3", ".m4a", ".ogg", ".opus", ".flac", ".aac"}
 EXTRACT_ABOVE_MB = 100
 MAX_UPLOAD_MB = 2048  # Deepgram's upload limit as third-party pages give it
 
-# Pay as you go prices per minute, from deepgram.com/pricing on 2026-10-26.
-# Speaker labels and smart formatting are included; keyterms are an add-on.
+# Pay as you go pre-recorded prices per minute, from deepgram.com/pricing on
+# 2026-10-26, checked again on 2026-12-03. The page opens on its Streaming
+# view (promo rates, diarization as an add-on): read the Pre-recorded view.
+# There, speaker labels and smart formatting are included, and keyterms are
+# an add-on. Multichannel bills each channel's minutes.
 PRICE_PER_MIN = {"multi": 0.0052, "other": 0.0043, "keyterms": 0.0013}
 
 OUTPUT_SUFFIXES = (".transcript.txt", ".response.json")
